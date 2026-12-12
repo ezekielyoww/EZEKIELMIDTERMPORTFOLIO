@@ -6,7 +6,7 @@ const links = [
   { label: 'Contact', href: '#contact' },
 ]
 
-function Navbar({ theme, onToggleTheme }) {
+function Navbar() {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
 
   return (
@@ -14,12 +14,15 @@ function Navbar({ theme, onToggleTheme }) {
       <nav
         className="mx-auto flex max-w-6xl items-center justify-between px-5 py-4"
       >
-        <a className="font-bold tracking-tight text-[var(--heading)]" href="#home">
-          Francisco Ezekiel Ello</a>
-
+        <a
+          className="font-semibold text-[var(--heading)]"
+          href="#home"
+        >
+          Francisco Ezekiel Ello
+        </a>
         <button
           aria-expanded={isMenuOpen}
-          className="rounded-lg border border-[var(--border)] px-3 py-2 text-sm md:hidden"
+          className="rounded-full border border-[var(--border)] px-4 py-2 text-sm md:hidden"
           onClick={() => setIsMenuOpen((isOpen) => !isOpen)}
           type="button"
         >
@@ -39,13 +42,6 @@ function Navbar({ theme, onToggleTheme }) {
               {label}
             </a>
           ))}
-          <button
-            className="rounded-full border border-[var(--border)] px-4 py-2 text-sm hover:border-[var(--accent)]"
-            onClick={onToggleTheme}
-            type="button"
-          >
-            {theme === 'light' ? 'Dark mode' : 'Light mode'}
-          </button>
         </div>
       </nav>
     </header>
