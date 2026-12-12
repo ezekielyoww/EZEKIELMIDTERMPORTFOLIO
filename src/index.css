@@ -18,8 +18,23 @@
   --image-overlay: rgb(15 23 42 / 60%);
 }
 
+:root[data-theme="light"] {
+  color-scheme: light;
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --text: #334155;
+  --muted: #64748b;
+  --heading: #0f172a;
+  --border: #cbd5e1;
+  --accent: #7c3aed;
+  --image-overlay: rgb(248 250 252 / 72%);
+}
+
 html {
   scroll-behavior: smooth;
+  transition:
+    background-color 250ms ease,
+    color 250ms ease;
 }
 
 body {
@@ -39,4 +54,26 @@ button {
 ::selection {
   background: #c4b5fd;
   color: #1e1b4b;
+}
+
+.hero-photo {
+  animation: slow-photo-move 8s ease-in-out infinite;
+  will-change: transform;
+}
+
+@keyframes slow-photo-move {
+  0%,
+  100% {
+    transform: translateX(-12px);
+  }
+
+  50% {
+    transform: translateX(12px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-photo {
+    animation: none;
+  }
 }
