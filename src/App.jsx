@@ -1,19 +1,27 @@
 import Navbar from './components/Navbar.jsx'
 import Hero from './components/Hero.jsx'
+import About from './components/About.jsx'
 
 function App() {
   return (
     <div
-      className="min-h-screen bg-[var(--bg)] text-[var(--text)] transition-colors"
-      style={{
-        backgroundImage:
-          'linear-gradient(var(--image-overlay), var(--image-overlay)), url("/bgimage.png")',
-        backgroundSize: 'cover',
-        backgroundPosition: 'center',
-      }}
+      className="relative min-h-screen bg-[var(--bg)] text-[var(--text)]"
     >
-      <Navbar />
-      <Hero />
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-x-0 top-0 z-0 h-screen bg-cover bg-center"
+        style={{
+          backgroundImage:
+            'linear-gradient(var(--image-overlay), var(--image-overlay)), url("/bgimage.png")',
+        }}
+      />
+      <div className="relative z-10">
+        <Navbar />
+        <main>
+          <Hero />
+          <About />
+        </main>
+      </div>
     </div>
   )
 }
