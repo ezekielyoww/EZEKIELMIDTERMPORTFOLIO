@@ -16,7 +16,15 @@ function App() {
   }
 
   return (
-    <div className="min-h-screen bg-[var(--bg)] text-[var(--text)] transition-colors">
+    <div
+      className="min-h-screen bg-[var(--bg)] text-[var(--text)] transition-colors"
+      style={{
+        backgroundImage:
+          'linear-gradient(var(--image-overlay), var(--image-overlay)), url("/bgimage.png")',
+        backgroundSize: 'cover',
+        backgroundPosition: 'center',
+      }}
+    >
       <Navbar theme={theme} onToggleTheme={toggleTheme} />
     </div>
   )
