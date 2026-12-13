@@ -46,7 +46,6 @@ const skillGroups = [
 function About() {
   return (
     <section
-      aria-labelledby="about-title"
       className="scroll-mt-24 bg-[var(--surface)] py-20"
       id="about"
     >

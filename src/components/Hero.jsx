@@ -69,7 +69,7 @@ function Hero() {
         <img
           alt="Francisco Ezekiel Ello"
           className="hero-photo max-h-[50vh] w-auto max-w-full object-contain object-bottom md:max-h-[calc(100vh-5rem)] md:w-full md:max-w-xl"
-          src="/myphoto.png"
+          src={`${import.meta.env.BASE_URL}myphoto.png`}
         />
       </div>
     </section>

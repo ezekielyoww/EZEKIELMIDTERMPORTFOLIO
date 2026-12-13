@@ -14,7 +14,7 @@ function App() {
         className="pointer-events-none absolute inset-x-0 top-0 z-0 h-screen bg-cover bg-center"
         style={{
           backgroundImage:
-            'linear-gradient(var(--image-overlay), var(--image-overlay)), url("/bgimage.png")',
+            `linear-gradient(var(--image-overlay), var(--image-overlay)), url("${import.meta.env.BASE_URL}bgimage.png")`,
         }}
       />
       <div className="relative z-10">

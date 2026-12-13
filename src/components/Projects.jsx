@@ -7,7 +7,7 @@ const projects = [
     title: 'BMO Management System',
     description:
       'An application made in OutSystems that digitizes equipment borrowing and returns at the Asia Pacific College Building Management Office. Students can browse available equipment and track their requests, while administrators manage the process.',
-    image: '/bmo-management-system.png',
+    image: `${import.meta.env.BASE_URL}bmo-management-system.png`,
     imageAlt:
       'BMO student dashboard showing available equipment and borrow requests',
     technologies: ['OutSystems'],
@@ -27,7 +27,7 @@ const projects = [
     title: 'BMO System v1',
     description:
       'An earlier version of our equipment-borrowing app, built for DATASTRUC to implement first-in, first-out (FIFO) queue behavior. This project became the foundation for our later BMO Management System in OutSystems. Built with HTML, CSS, JavaScript, and Python.',
-    image: '/bmo-fifo-borrowing-queue.png',
+    image: `${import.meta.env.BASE_URL}bmo-fifo-borrowing-queue.png`,
     imageAlt: 'Student dashboard for the BMO equipment borrowing queue',
     technologies: ['HTML', 'CSS', 'JavaScript', 'Python'],
     link: 'https://bmo.aldocr.space/student',
@@ -45,7 +45,7 @@ const projects = [
     title: 'RAMLine v1',
     description:
       'A cafeteria preorder web app and UI/UX concept built with HTML, CSS, and JavaScript. It organizes food vendors on the Ground Floor and 7th Floor into browsable stall cards, with interactive menu modals and preorder tracking so students can order ahead and pick up meals between classes.',
-    image: '/ramline.png',
+    image: `${import.meta.env.BASE_URL}ramline.png`,
     imageAlt: 'RAMLine cafeteria preorder interface showing campus food stalls',
     technologies: ['HTML', 'CSS', 'JavaScript'],
     link: 'https://elloramlineapp.unaux.com/?i=1',
@@ -58,7 +58,7 @@ const projects = [
     title: 'RAMLine v2',
     description:
       'A WEBPROG version of the RAMLine cafeteria preorder app, featuring stall browsing, a shopping cart, and payment options. Built with Bootstrap, HTML, CSS, and JavaScript.',
-    image: '/ramline-v2.png',
+    image: `${import.meta.env.BASE_URL}ramline-v2.png`,
     imageAlt:
       'RAMLine V2 cafeteria ordering page with food stalls and a shopping cart',
     technologies: ['Bootstrap', 'HTML', 'CSS', 'JavaScript'],
@@ -72,7 +72,7 @@ const projects = [
     title: 'RAMLine v3',
     description:
       'A React-based cafeteria stall directory built with Vite. Students can browse Ground Floor and 7th Floor stalls, search and filter by food category, and check stall hours and availability.',
-    image: '/ramline-v3.png',
+    image: `${import.meta.env.BASE_URL}ramline-v3.png`,
     imageAlt:
       'RAMLine v3 stall directory showing Ground Floor vendors and their availability',
     technologies: ['React', 'Vite', 'HTML', 'CSS', 'JavaScript'],
@@ -86,7 +86,7 @@ const projects = [
     title: 'VALOTIPS',
     description:
       'A VALORANT news and tips platform created for a WEBPROG assignment using HTML, CSS, and JavaScript. It covers the competitive scene, game updates, and gameplay tips to help players stay informed and improve their skills.',
-    image: '/valotips.png',
+    image: `${import.meta.env.BASE_URL}valotips.png`,
     imageAlt: 'VALOTIPS homepage with navigation for news, blogs, and about',
     technologies: ['HTML', 'CSS', 'JavaScript'],
     link: 'https://ezekielyoww.github.io/valotipsbyezekiel/',
@@ -114,7 +114,6 @@ function Projects() {
 
   return (
     <section
-      aria-labelledby="projects-title"
       className="mx-auto max-w-6xl scroll-mt-24 px-5 py-20"
       id="projects"
     >
@@ -179,10 +178,7 @@ function Projects() {
                 <p className="mt-3 leading-relaxed text-[var(--text)]">
                   {description}
                 </p>
-                <ul
-                  aria-label={`${title} technologies`}
-                  className="mt-5 flex flex-wrap gap-4"
-                >
+                <ul className="mt-5 flex flex-wrap gap-4">
                   {technologies.map((technology) => (
                     <li
                       className="rounded-full border border-[var(--border)] bg-[var(--bg)] px-4 py-1.5 text-xs font-medium text-[var(--muted)]"

@@ -59,10 +59,7 @@ function Contact() {
           </h2>
           <p className="mt-3 text-lg text-[var(--muted)]">BSIT Student</p>
 
-          <ul
-            aria-label="Contact links"
-            className="mt-5 grid gap-3 sm:grid-cols-2"
-          >
+          <ul className="mt-5 grid gap-3 sm:grid-cols-2">
             {contactLinks.map(
               ({ label, detail, href, icon, external, iconStyle }) => (
                 <li key={detail}>
@@ -99,7 +96,7 @@ function Contact() {
               alt="Photo of Ezekiel"
               className="aspect-[4/5] w-full rounded-2xl object-cover object-top"
               loading="lazy"
-              src="/myphoto.png"
+              src={`${import.meta.env.BASE_URL}myphoto.png`}
             />
             <div className="pointer-events-none absolute inset-x-2 bottom-2 h-1/3 rounded-b-2xl bg-gradient-to-t from-slate-950/60 to-transparent" />
           </div>

@@ -50,7 +50,7 @@ function Navbar() {
           <img
             alt="John Fortnite"
             className="size-9 shrink-0 rounded-full border border-[var(--border)] object-cover"
-            src="/johnfortnite.jpg"
+            src={`${import.meta.env.BASE_URL}johnfortnite.jpg`}
           />
           <span>Ezekiel</span>
         </a>
@@ -71,7 +71,6 @@ function Navbar() {
             ))}
           </div>
           <button
-            aria-label={`Switch to ${theme === 'light' ? 'dark' : 'light'} mode`}
             className="flex size-10 items-center justify-center rounded-full border border-[var(--border)] bg-[var(--surface)] text-[var(--heading)] transition-colors hover:border-[var(--accent)] hover:text-[var(--accent)]"
             onClick={() => setTheme((currentTheme) => currentTheme === 'light' ? 'dark' : 'light')}
             title={`Switch to ${theme === 'light' ? 'dark' : 'light'} mode`}
@@ -81,9 +80,11 @@ function Navbar() {
               aria-hidden="true"
               className={`fa-solid ${theme === 'light' ? 'fa-moon' : 'fa-sun'} text-sm`}
             />
+            <span className="sr-only">
+              Switch to {theme === 'light' ? 'dark' : 'light'} mode
+            </span>
           </button>
           <button
-            aria-label={isMenuOpen ? 'Close navigation menu' : 'Open navigation menu'}
             aria-expanded={isMenuOpen}
             aria-controls="primary-navigation"
             className="flex size-10 items-center justify-center rounded-full border border-[var(--border)] text-[var(--heading)] md:hidden"
@@ -98,6 +99,9 @@ function Navbar() {
                   : byPrefixAndName.fas['bars']
               }
             />
+            <span className="sr-only">
+              {isMenuOpen ? 'Close navigation menu' : 'Open navigation menu'}
+            </span>
           </button>
         </div>
       </nav>
