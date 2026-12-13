@@ -35,7 +35,6 @@ function Hero() {
       className="mx-auto grid min-h-[calc(100vh-4rem)] max-w-6xl items-center gap-8 px-5 md:grid-cols-2"
       id="home"
     >
-      {/* Left Text Column */}
       <div className="py-12 md:py-20">
         <p className="mb-4 text-sm font-semibold uppercase tracking-[0.2em] text-[var(--accent)]">
           Hello there! I'm Ezekiel
@@ -59,7 +58,7 @@ function Hero() {
             View my projects
           </a>
           <a
-            className="rounded-full border-2 border-[var(--accent)] bg-[var(--accent)]/15 px-6 py-3 text-sm font-semibold text-[var(--heading)] shadow-[0_0_20px_rgb(167_139_250/35%)] transition-all hover:-translate-y-0.5 hover:bg-[var(--accent)] hover:text-white hover:shadow-[0_8px_24px_rgb(167_139_250/45%)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--accent)]"
+            className="rounded-full border-2 border-[var(--accent)] bg-[var(--accent)]/15 px-6 py-3 text-sm font-semibold text-[var(--heading)] shadow-[0_0_20px_rgb(109_40_217/25%)] transition-all hover:-translate-y-0.5 hover:bg-[var(--accent)] hover:text-white hover:shadow-[0_8px_24px_rgb(109_40_217/35%)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[var(--accent)]"
             href="#contact"
           >
             Contact me
@@ -69,7 +68,7 @@ function Hero() {
       <div className="flex h-full items-end justify-center self-end md:justify-end">
         <img
           alt="Francisco Ezekiel Ello"
-          className="hero-photo max-h-[calc(100vh-5rem)] w-full max-w-xl object-contain object-bottom"
+          className="hero-photo max-h-[50vh] w-auto max-w-full object-contain object-bottom md:max-h-[calc(100vh-5rem)] md:w-full md:max-w-xl"
           src="/myphoto.png"
         />
       </div>
