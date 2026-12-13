@@ -89,6 +89,7 @@ const projects = [
     image: '/valotips.png',
     imageAlt: 'VALOTIPS homepage with navigation for news, blogs, and about',
     technologies: ['HTML', 'CSS', 'JavaScript'],
+    link: 'https://ezekielyoww.github.io/valotipsbyezekiel/',
     membersLabel: 'Built by',
     members: ['Francisco Ezekiel C. Ello'],
   },

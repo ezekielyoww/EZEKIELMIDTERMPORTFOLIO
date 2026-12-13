@@ -1,4 +1,13 @@
 import { useEffect, useState } from 'react'
+import { faBars, faXmark } from '@fortawesome/free-solid-svg-icons'
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
+
+const byPrefixAndName = {
+  fas: {
+    bars: faBars,
+    xmark: faXmark,
+  },
+}
 
 const links = [
   { label: 'About', href: '#about' },
@@ -35,10 +44,15 @@ function Navbar() {
         className="relative mx-auto flex max-w-6xl items-center justify-between px-5 py-4"
       >
         <a
-          className="font-semibold text-[var(--heading)]"
+          className="flex items-center gap-3 font-semibold text-[var(--heading)]"
           href="#home"
         >
-          Francisco Ezekiel Ello
+          <img
+            alt="John Fortnite"
+            className="size-9 shrink-0 rounded-full border border-[var(--border)] object-cover"
+            src="/johnfortnite.jpg"
+          />
+          <span>Ezekiel</span>
         </a>
         <div className="flex items-center gap-3 md:gap-8">
           <div
@@ -69,13 +83,21 @@ function Navbar() {
             />
           </button>
           <button
+            aria-label={isMenuOpen ? 'Close navigation menu' : 'Open navigation menu'}
             aria-expanded={isMenuOpen}
             aria-controls="primary-navigation"
-            className="rounded-full border border-[var(--border)] px-4 py-2 text-sm md:hidden"
+            className="flex size-10 items-center justify-center rounded-full border border-[var(--border)] text-[var(--heading)] md:hidden"
             onClick={() => setIsMenuOpen((isOpen) => !isOpen)}
             type="button"
           >
-            {isMenuOpen ? 'Close' : 'Menu'}
+            <FontAwesomeIcon
+              aria-hidden="true"
+              icon={
+                isMenuOpen
+                  ? byPrefixAndName.fas['xmark']
+                  : byPrefixAndName.fas['bars']
+              }
+            />
           </button>
         </div>
       </nav>

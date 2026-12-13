@@ -14,7 +14,7 @@
   --muted: #94a3b8;
   --heading: #f8fafc;
   --border: #29364b;
-  --accent: #a78bfa;
+  --accent: #8b5cf6;
   --image-overlay: rgb(15 23 42 / 60%);
 }
 
@@ -26,7 +26,7 @@
   --muted: #64748b;
   --heading: #0f172a;
   --border: #cbd5e1;
-  --accent: #7c3aed;
+  --accent: #6d28d9;
   --image-overlay: rgb(248 250 252 / 72%);
 }
 
@@ -52,8 +52,8 @@ button {
 }
 
 ::selection {
-  background: #c4b5fd;
-  color: #1e1b4b;
+  background: #6d28d9;
+  color: #ffffff;
 }
 
 .hero-photo {
