@@ -93,7 +93,7 @@ function Contact() {
           </ul>
         </div>
 
-        <div className="mx-auto w-full max-w-xs lg:w-64">
+        <div className="mx-auto w-full max-w-xs lg:w-64 lg:translate-y-8">
           <div className="relative overflow-hidden rounded-3xl border border-[var(--border)] bg-[var(--bg)] p-2">
             <img
               alt="Photo of Ezekiel"
